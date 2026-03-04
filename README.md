@@ -52,4 +52,4 @@ index.css
 
 ![Articles](./screenshot1.png)
 
-![Acticle](.screenshot2.png)
+![Acticle](./screenshot2.png)
