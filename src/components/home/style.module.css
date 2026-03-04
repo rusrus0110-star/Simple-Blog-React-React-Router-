@@ -1,0 +1,33 @@
+.page {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.title {
+  margin: 0 0 10px;
+  font-size: 34px;
+  letter-spacing: 0.2px;
+}
+
+.text {
+  margin: 0 0 16px;
+  color: rgba(232, 238, 252, 0.8);
+  line-height: 1.5;
+}
+
+.cta {
+  display: inline-block;
+  text-decoration: none;
+  color: #ffffff;
+  background: rgba(99, 102, 241, 0.9);
+  padding: 10px 14px;
+  border-radius: 12px;
+  transition: 120ms ease;
+}
+
+.cta:hover {
+  transform: translateY(-1px);
+  background: rgba(99, 102, 241, 1);
+}

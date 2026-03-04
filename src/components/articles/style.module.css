@@ -1,0 +1,90 @@
+.page {
+  display: grid;
+  gap: 14px;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.title {
+  margin: 0;
+  font-size: 30px;
+}
+
+.button {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e8eefc;
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 120ms ease;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.badge {
+  font-size: 12px;
+  color: rgba(232, 238, 252, 0.8);
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(232, 238, 252, 0.35);
+}
+
+.cardTitle {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.excerpt {
+  margin: 0 0 10px;
+  color: rgba(232, 238, 252, 0.75);
+  line-height: 1.5;
+}
+
+.readMore {
+  text-decoration: none;
+  color: #c7d2fe;
+  font-weight: 600;
+}
+
+.readMore:hover {
+  text-decoration: underline;
+}
